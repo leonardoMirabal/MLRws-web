@@ -1,4 +1,4 @@
-# MLRws sample manager
+# MLRws sample manager (beta)
 
 A web app to load samples onto, and download tracks from, a Music Thing
 Modular Workshop Computer running MLRws, over USB (Web Serial). It also sets
